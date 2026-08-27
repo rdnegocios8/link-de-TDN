@@ -350,6 +350,7 @@ INDICE MESTRE DE DOCUMENTACAO - CONFIGURADOR DE TRIBUTOS (FISA170)
 
 [*] Cross Segmento - TOTVS Backoffice (Linha Protheus) - FIS - FISA170 - Como utilizar o Facilitador de cadastro no perfil de produtos e participante no Configurador de Tributos?
     Link: https://centraldeatendimento.totvs.com/hc/pt-br/articles/34824467940247-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-FIS-FISA170-Como-utilizar-o-Facilitador-de-cadastro-no-perfil-de-produtos-e-participante-no-Configurador-de-Tributos
+    Guia interno (do zero, filtro B1_GRTRIB = "001 "): Guia_Facilitador_Perfil_Produto_B1_GRTRIB.md
 
 [*] Cross Segmento - TOTVS Backoffice (Linha Protheus) - FIS - FISA170 - Compartilhamento de Tabelas de Perfis, Regras de Cálculo e Regra de Escrituração
     Link: https://centraldeatendimento.totvs.com/hc/pt-br/articles/36181199260183-Cross-Segmento-TOTVS-Backoffice-Linha-Protheus-FIS-FISA170-Compartilhamento-de-Tabelas-de-Perfis-Regras-de-C%C3%A1lculo-e-Regra-de-Escritura%C3%A7%C3%A3o
